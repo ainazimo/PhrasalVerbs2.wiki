@@ -1,4 +1,5 @@
-Welcome to the PhrasalVerbs2 wiki!
+Welcome to the PhrasalVerbs wiki!
+(java 14, javafx 14)
 # Project description (Presentation)
 
 Start! 
@@ -17,5 +18,12 @@ If your answer is incorrect or if you do not know it, the typing field will be s
 
 ![](https://sun9-44.userapi.com/c857536/v857536730/209977/5zAA9pLzbL0.jpg)
 
+Keep your progress as high as you can. I hope you enjoy it. Good luck! =D
 
 ![](https://sun9-65.userapi.com/c857536/v857536730/209995/qe8MFVzsPBo.jpg)
+
+# UML diagrams
+
+<img src="https://sun9-36.userapi.com/c857536/v857536895/205f5b/ICGukh4Uh0g.jpg" width="500">
+
+<img src="https://sun9-37.userapi.com/c857536/v857536895/205f63/uhBlgxMUQHY.jpg" width="500">
